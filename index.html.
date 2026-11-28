@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CINE BUENO: projeto de catálogo de filmes e séries.">
+<title>CINE BUENO</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080b12;
+  color: white;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+header {
+  padding: 22px 7%;
+  background: #101725;
+  border-bottom: 1px solid #26364b;
+}
+
+.logo {
+  color: #36a5ff;
+  font-size: 27px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+main {
+  max-width: 850px;
+  margin: 90px auto;
+  padding: 25px;
+  text-align: center;
+}
+
+.tag {
+  color: #36a5ff;
+  font-size: 13px;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+h1 {
+  font-size: clamp(38px, 9vw, 65px);
+  margin-bottom: 20px;
+}
+
+h1 span {
+  color: #36a5ff;
+}
+
+.description {
+  color: #b8c3d1;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 650px;
+  margin: 0 auto 35px;
+}
+
+.card {
+  background: #111a29;
+  border: 1px solid #26364b;
+  border-radius: 16px;
+  padding: 28px;
+  text-align: left;
+  margin-top: 35px;
+}
+
+.card h2 {
+  color: #36a5ff;
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #c2ccda;
+  line-height: 1.8;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 15px;
+  color: #78889d;
+  font-size: 13px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">CINE BUENO</div>
+</header>
+
+<main>
+  <div class="tag">CINEMA • SÉRIES • ANIME</div>
+
+  <h1>Bem-vindo ao <span>CINE BUENO</span></h1>
+
+  <p class="description">
+    O CINE BUENO é um projeto em desenvolvimento
+    criado para reunir informações sobre filmes,
+    séries e animes em um só lugar.
+  </p>
+
+  <section class="card">
+    <h2>Sobre o projeto</h2>
+    <p>
+      Nosso objetivo é desenvolver um catálogo
+      organizado e fácil de utilizar, com informações
+      sobre produções, temporadas, sinopses e
+      imagens de filmes e séries.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>Informações e tecnologia</h2>
+    <p>
+      O projeto pretende utilizar a API do TMDB
+      para consultar informações e imagens de
+      filmes e séries.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>Desenvolvimento</h2>
+    <p>
+      Este projeto está em desenvolvimento.
+      Novas funcionalidades serão adicionadas
+      durante sua criação.
+    </p>
+  </section>
+</main>
+
+<footer>
+  CINE BUENO © 2026 — Projeto independente.
+  <br><br>
+  Este projeto não é afiliado ao TMDB.
+</footer>
+
+</body>
+</html>
